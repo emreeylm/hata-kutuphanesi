@@ -1,0 +1,18 @@
+{
+  "generator": "Built-in image_gen",
+  "purpose": "Temsili kalite hata fotoğrafları; yalnız demo/test kullanımı.",
+  "prompts": [
+    {
+      "asset": "surface-scratches.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: illustrative demo photograph for an industrial quality defect catalogue, not a real inspection record. Single realistic macro photograph of a machined steel bar lying on a neutral dark gray inspection bench, three clearly visible long fresh surface scratches across its brushed silver surface, grazing soft workshop light emphasizing scratches, crisp realistic metal texture, restrained documentary photography, close framing, no people, no logos, no measurements or claims. Landscape 3:2. Small discreet corner caption exactly 'TEMSILI TEST'. No collage."
+    },
+    {
+      "asset": "weld-porosity.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: illustrative demo photograph for an industrial quality defect catalogue, not a real inspection record. Single realistic close-up photograph of a steel weld bead on a gray steel plate, visible surface porosity as several small round gas pinholes scattered within the weld bead, metal texture with subtle heat discoloration, neutral gray inspection bench background, diffuse workshop lighting, documentary industrial macro photography, sharp focus on pores, no people, no logos, no measurements or claims. Landscape 3:2. Small discreet corner caption exactly 'TEMSILI TEST'. No collage."
+    },
+    {
+      "asset": "weld-crack.jpg",
+      "prompt": "Use case: photorealistic-natural. Asset type: illustrative demo photograph for an industrial quality defect catalogue, not a real inspection record. Single realistic macro photograph of a welded steel coupon with a clearly visible thin irregular longitudinal crack through part of the weld bead, continuous weld ripples either side, silver gray steel with restrained heat discoloration, plain gray inspection bench background, grazing soft light revealing the crack, crisp documentary industrial photography, no people, no logos, no measurements or claims. Landscape 3:2. Small discreet corner caption exactly 'TEMSILI TEST'. No collage."
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "results": [
+    {
+      "name": "Photo async change-name",
+      "status": "PASS"
+    },
+    {
+      "name": "Photo async remove-old",
+      "status": "PASS"
+    },
+    {
+      "name": "Disabled Select keyboard",
+      "status": "PASS"
+    },
+    {
+      "name": "Disabled Select required input",
+      "status": "PASS"
+    },
+    {
+      "name": "Action duplicate lock and error",
+      "status": "PASS"
+    },
+    {
+      "name": "Clear effectiveness result",
+      "status": "BUG",
+      "detail": "Blank choice is omitted from PATCH body; old effective result remains."
+    },
+    {
+      "name": "Retry after successful write / failed reload",
+      "status": "BUG",
+      "detail": "Two create requests for the same form."
+    },
+    {
+      "name": "Machine profile hash change",
+      "status": "BUG",
+      "detail": "Same mounted component ignores updated ?m= parameter."
+    },
+    {
+      "name": "Istanbul midnight date",
+      "status": "PASS"
+    },
+    {
+      "name": "Incident quantity validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Excess disposition blocks close",
+      "status": "PASS"
+    },
+    {
+      "name": "Photo replacement diff",
+      "status": "PASS"
+    },
+    {
+      "name": "Remove one of two identical photos",
+      "status": "BUG",
+      "detail": "Both identical photo entries are removed."
+    },
+    {
+      "name": "Incident operation membership",
+      "status": "BUG",
+      "detail": "Stale process-card operation passes form submit checks (synthetic inconsistent relationship)."
+    },
+    {
+      "name": "Reload response ordering",
+      "status": "BUG",
+      "detail": "Older completed response replaces a newer cached response."
+    },
+    {
+      "name": "NewDefectForm photo preparation submit guard",
+      "status": "PASS"
+    },
+    {
+      "name": "EditDefectForm photo preparation submit guard",
+      "status": "PASS"
+    },
+    {
+      "name": "Machine change clears defect and operation",
+      "status": "PASS"
+    },
+    {
+      "name": "SummaryPage/snapshot",
+      "status": "PASS",
+      "bytes": 10593
+    },
+    {
+      "name": "SummaryPage/empty",
+      "status": "PASS",
+      "bytes": 9704
+    },
+    {
+      "name": "CataloguePage/snapshot",
+      "status": "PASS",
+      "bytes": 29690
+    },
+    {
+      "name": "CataloguePage/empty",
+      "status": "PASS",
+      "bytes": 8342
+    },
+    {
+      "name": "FacilitiesPage/snapshot",
+      "status": "PASS",
+      "bytes": 5923
+    },
+    {
+      "name": "FacilitiesPage/empty",
+      "status": "PASS",
+      "bytes": 4966
+    },
+    {
+      "name": "MachineDefectsPage/snapshot",
+      "status": "PASS",
+      "bytes": 11286
+    },
+    {
+      "name": "MachineDefectsPage/empty",
+      "status": "PASS",
+      "bytes": 2495
+    },
+    {
+      "name": "IncidentsPage/snapshot",
+      "status": "PASS",
+      "bytes": 11998
+    },
+    {
+      "name": "IncidentsPage/empty",
+      "status": "PASS",
+      "bytes": 6837
+    },
+    {
+      "name": "VersionsPage/snapshot",
+      "status": "PASS",
+      "bytes": 2789
+    },
+    {
+      "name": "VersionsPage/empty",
+      "status": "PASS",
+      "bytes": 2112
+    }
+  ],
+  "renderWarnings": [],
+  "limits": "Node/component doubles and SSR; no browser/HTTP/mobile/HEIC end-to-end testing.",
+  "date": "2026-10-26",
+  "forms": {
+    "forms": [
+      {
+        "name": "new-defect",
+        "status": "PASS",
+        "bytes": 5583
+      },
+      {
+        "name": "edit-defect",
+        "status": "PASS",
+        "bytes": 5116
+      },
+      {
+        "name": "new-group",
+        "status": "PASS",
+        "bytes": 2777
+      },
+      {
+        "name": "new-incident",
+        "status": "PASS",
+        "bytes": 7354
+      },
+      {
+        "name": "facilities-form",
+        "status": "PASS",
+        "bytes": 1402
+      },
+      {
+        "name": "machines-form",
+        "status": "PASS",
+        "bytes": 3384
+      },
+      {
+        "name": "operations-form",
+        "status": "PASS",
+        "bytes": 2661
+      },
+      {
+        "name": "root-cause",
+        "status": "PASS",
+        "bytes": 3030
+      },
+      {
+        "name": "root-cause-closed",
+        "status": "PASS",
+        "bytes": 3003
+      },
+      {
+        "name": "disposition",
+        "status": "PASS",
+        "bytes": 1476
+      },
+      {
+        "name": "close",
+        "status": "PASS",
+        "bytes": 413
+      },
+      {
+        "name": "reopen",
+        "status": "PASS",
+        "bytes": 469
+      },
+      {
+        "name": "status-history",
+        "status": "PASS",
+        "bytes": 0
+      }
+    ],
+    "warnings": []
+  },
+  "demoApi": {
+    "routePatterns": 10,
+    "totalPatterns": 10,
+    "calls": 13,
+    "photoRoundtrip": true,
+    "sourceDataChanged": false
+  },
+  "data": {
+    "brokenRefs": [],
+    "duplicateCards": [
+      {
+        "key": [
+          "def-1",
+          "mac-1",
+          "op-hadde"
+        ],
+        "count": 2
+      },
+      {
+        "key": [
+          "def-4",
+          "mac-3",
+          "op-wld"
+        ],
+        "count": 2
+      }
+    ],
+    "photos": [
+      {
+        "code": "FC-003",
+        "url": "/demo-photos/surface-scratches.jpg",
+        "sourceExists": true,
+        "buildExists": true
+      },
+      {
+        "code": "FC-004",
+        "url": "/demo-photos/weld-porosity.jpg",
+        "sourceExists": true,
+        "buildExists": true
+      },
+      {
+        "code": "FC-007",
+        "url": "/demo-photos/weld-crack.jpg",
+        "sourceExists": true,
+        "buildExists": true
+      }
+    ],
+    "counts": {
+      "groups": 8,
+      "defects": 8,
+      "versionLogs": 3,
+      "processCards": 5,
+      "facilities": 2,
+      "machines": 3,
+      "operations": 4,
+      "incidents": 5,
+      "auditLogs": 8
+    }
+  },
+  "check": "passed",
+  "build": "passed; HEIC dynamic chunk size warning",
+  "scopeExclusions": [
+    "No database connection",
+    "Demo data resets on restart",
+    "Production authentication and NCR integration",
+    "Production backend validation gaps"
+  ],
+  "applicationCodeChanged": false
+}

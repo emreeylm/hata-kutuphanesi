@@ -1,0 +1,194 @@
+{
+  "date": "2026-10-26",
+  "scope": "Review only; no application behavior changes",
+  "render": {
+    "results": [
+      {
+        "page": "SummaryPage",
+        "data": "snapshot",
+        "ok": true,
+        "bytes": 10574
+      },
+      {
+        "page": "SummaryPage",
+        "data": "empty",
+        "ok": true,
+        "bytes": 9685
+      },
+      {
+        "page": "CataloguePage",
+        "data": "snapshot",
+        "ok": true,
+        "bytes": 28391
+      },
+      {
+        "page": "CataloguePage",
+        "data": "empty",
+        "ok": true,
+        "bytes": 8323
+      },
+      {
+        "page": "FacilitiesPage",
+        "data": "snapshot",
+        "ok": true,
+        "bytes": 5751
+      },
+      {
+        "page": "FacilitiesPage",
+        "data": "empty",
+        "ok": true,
+        "bytes": 4794
+      },
+      {
+        "page": "MachineDefectsPage",
+        "data": "snapshot",
+        "ok": true,
+        "bytes": 10399
+      },
+      {
+        "page": "MachineDefectsPage",
+        "data": "empty",
+        "ok": true,
+        "bytes": 2424
+      },
+      {
+        "page": "IncidentsPage",
+        "data": "snapshot",
+        "ok": true,
+        "bytes": 11081
+      },
+      {
+        "page": "IncidentsPage",
+        "data": "empty",
+        "ok": true,
+        "bytes": 6750
+      },
+      {
+        "page": "VersionsPage",
+        "data": "snapshot",
+        "ok": true,
+        "bytes": 2774
+      },
+      {
+        "page": "VersionsPage",
+        "data": "empty",
+        "ok": true,
+        "bytes": 2097
+      }
+    ],
+    "warnings": []
+  },
+  "apiAndModel": [
+    {
+      "name": "Geçerli hata oluşturma",
+      "status": 201,
+      "version": 1,
+      "history": true
+    },
+    {
+      "name": "Gerekçesiz hata düzenleme",
+      "status": 400
+    },
+    {
+      "name": "Pasif hata düzenleme",
+      "status": 409
+    },
+    {
+      "name": "Aynı adlı hata oluşturma",
+      "status": 201
+    },
+    {
+      "name": "Altı fotoğraf kaydı",
+      "status": 200
+    },
+    {
+      "name": "Olmayan gruba hata",
+      "status": 201
+    },
+    {
+      "name": "Mükerrer proses kartı",
+      "status": 201
+    },
+    {
+      "name": "Yanlış hata URL ile kart silme",
+      "status": 204,
+      "removed": true
+    },
+    {
+      "name": "Olmayan makineye proses kartı",
+      "status": 201
+    },
+    {
+      "name": "Mükerrer tesis kodu",
+      "status": 201
+    },
+    {
+      "name": "Negatif olay miktarı",
+      "status": 201
+    },
+    {
+      "name": "Üretimden fazla hata miktarı",
+      "status": 201,
+      "rate": 200
+    },
+    {
+      "name": "Eksikleri olan olay kapatma",
+      "status": 200
+    },
+    {
+      "name": "Geçersiz olay durumu",
+      "status": 200
+    },
+    {
+      "name": "Olmayan olay düzenleme",
+      "error": "Cannot read properties of undefined (reading 'status')"
+    },
+    {
+      "name": "Kapalı olayı düzenleme",
+      "status": 409
+    },
+    {
+      "name": "Gerekçesiz yeniden açma",
+      "status": 400
+    },
+    {
+      "name": "Kapalı kaydın geçmişini değiştirme",
+      "status": 200
+    },
+    {
+      "name": "Gerekçeli yeniden açma",
+      "status": 200
+    },
+    {
+      "name": "Fazla ürün kararı ile kapatma kontrolü",
+      "blockers": []
+    },
+    {
+      "name": "Etkinlik tarihi boş kapatma",
+      "blockers": []
+    },
+    {
+      "name": "Gece yarısından sonra UTC tarih",
+      "localDate": "2026-10-26 01:30 +03:00",
+      "formDefault": "2026-10-25"
+    }
+  ],
+  "additionalChecks": {
+    "positiveRoutePatterns": "10/10",
+    "photoStaleName": "reproduced with mocked decoding",
+    "photoDeletedReturns": "reproduced with mocked decoding",
+    "photoEarlySave": "reproduced with mocked decoding",
+    "disabledOptionKeyboard": "reproduced with mocked hooks",
+    "disabledRequiredHiddenInput": "missing disabled attribute verified",
+    "staleArrayWrite": "lost prior addition reproduced",
+    "invalidJson": "SyntaxError thrown from request event reproduced",
+    "fabricatedAudit": "accepted by route handler",
+    "brokenSnapshotRefs": 0,
+    "duplicateProcessCardGroups": 2,
+    "demoPhotoFiles": 3,
+    "browser": "Unavailable",
+    "http": "Not executed",
+    "check": "passed",
+    "build": "passed with HEIC chunk size warning"
+  }
+}
